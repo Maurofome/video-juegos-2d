@@ -130,6 +130,7 @@ GameObject:
   - component: {fileID: 15882470}
   - component: {fileID: 15882471}
   - component: {fileID: 15882472}
+  - component: {fileID: 15882473}
   m_Layer: 0
   m_Name: Attack (5)_0 (1)
   m_TagString: MUERTE
@@ -146,11 +147,11 @@ Transform:
   m_GameObject: {fileID: 15882469}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 13.25308, y: -4.97188, z: 0}
+  m_LocalPosition: {x: 16.54, y: -4.92, z: 0}
   m_LocalScale: {x: 0.25, y: 0.25, z: 0.25}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 443138978}
+  m_Father: {fileID: 1456337656}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!212 &15882471
 SpriteRenderer:
@@ -257,6 +258,28 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 3.33, y: 4.41}
   m_EdgeRadius: 0
+--- !u!95 &15882473
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 15882469}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: c862a189bcb9b0c46ba48f6b3e72a074, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1 &199271175
 GameObject:
   m_ObjectHideFlags: 0
@@ -606,6 +629,7 @@ GameObject:
   - component: {fileID: 282558609}
   - component: {fileID: 282558610}
   - component: {fileID: 282558611}
+  - component: {fileID: 282558612}
   m_Layer: 0
   m_Name: Attack (1)_0
   m_TagString: MUERTE
@@ -733,6 +757,28 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 3.47, y: 5.15}
   m_EdgeRadius: 0
+--- !u!95 &282558612
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 282558608}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 92a7b480414091a49a92b766378253dd, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1 &300915163
 GameObject:
   m_ObjectHideFlags: 0
@@ -1147,10 +1193,10 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
-  - {fileID: 1423112082}
-  - {fileID: 15882470}
+  - {fileID: 1729117391}
+  - {fileID: 1456337656}
   - {fileID: 282558609}
-  - {fileID: 1185873181}
+  - {fileID: 2090681496}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &458489419
@@ -2617,6 +2663,7 @@ MonoBehaviour:
   contador_premios: 0
   TextoPremios: {fileID: 1539932050}
   animator: {fileID: 0}
+  Muerto: 0
 --- !u!61 &1180113036
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -2723,6 +2770,7 @@ GameObject:
   - component: {fileID: 1185873181}
   - component: {fileID: 1185873182}
   - component: {fileID: 1185873183}
+  - component: {fileID: 1185873184}
   m_Layer: 0
   m_Name: Attack (1)_0 (1)
   m_TagString: MUERTE
@@ -2743,7 +2791,7 @@ Transform:
   m_LocalScale: {x: 0.25, y: 0.25, z: 0.25}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 443138978}
+  m_Father: {fileID: 2090681496}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!212 &1185873182
 SpriteRenderer:
@@ -2850,6 +2898,28 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 3.47, y: 5.15}
   m_EdgeRadius: 0
+--- !u!95 &1185873184
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1185873180}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 92a7b480414091a49a92b766378253dd, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1 &1239050558
 GameObject:
   m_ObjectHideFlags: 0
@@ -3890,6 +3960,7 @@ GameObject:
   - component: {fileID: 1423112082}
   - component: {fileID: 1423112083}
   - component: {fileID: 1423112084}
+  - component: {fileID: 1423112085}
   m_Layer: 0
   m_Name: Attack (5)_0
   m_TagString: MUERTE
@@ -3910,7 +3981,7 @@ Transform:
   m_LocalScale: {x: 0.25, y: 0.25, z: 0.25}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 443138978}
+  m_Father: {fileID: 1729117391}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!212 &1423112083
 SpriteRenderer:
@@ -4017,6 +4088,28 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 3.33, y: 4.41}
   m_EdgeRadius: 0
+--- !u!95 &1423112085
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1423112081}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 92a7b480414091a49a92b766378253dd, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1 &1429246741
 GameObject:
   m_ObjectHideFlags: 0
@@ -4095,6 +4188,38 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 2.4240463, y: 0.088733554}
   m_EdgeRadius: 0
+--- !u!1 &1456337655
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1456337656}
+  m_Layer: 0
+  m_Name: Enemigo Patrullar2
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1456337656
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1456337655}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 15882470}
+  m_Father: {fileID: 443138978}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1537125156
 GameObject:
   m_ObjectHideFlags: 0
@@ -4994,6 +5119,38 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 0.5123824, y: 0.53550625}
   m_EdgeRadius: 0
+--- !u!1 &1729117390
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1729117391}
+  m_Layer: 0
+  m_Name: Enemigo Patrullar
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1729117391
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1729117390}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 1423112082}
+  m_Father: {fileID: 443138978}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1745986664
 GameObject:
   m_ObjectHideFlags: 0
@@ -5964,6 +6121,38 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!1 &2090681495
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2090681496}
+  m_Layer: 0
+  m_Name: Enemigo Idle
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2090681496
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2090681495}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 1185873181}
+  m_Father: {fileID: 443138978}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &2146828207
 GameObject:
   m_ObjectHideFlags: 0

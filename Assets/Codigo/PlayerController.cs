@@ -24,6 +24,7 @@ public class PlayerController : MonoBehaviour
 
     //Animaciones
     public Animator animator;
+    public bool Muerto = false;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -35,11 +36,16 @@ public class PlayerController : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        //Movimiento del Jugador 
-        MovimientoHorizontal = Input.GetAxis("Horizontal");
+        //Movimiento del Jugador
 
-        //la fuerza con la que se mueve el jugador
-        var VectorMovimiento = new Vector2(MovimientoHorizontal * VelocidadMovimiento, rb.linearVelocity.y);
+        if (Muerto == false)
+        {
+            MovimientoHorizontal = Input.GetAxis("Horizontal");
+        }
+
+
+            //la fuerza con la que se mueve el jugador
+            var VectorMovimiento = new Vector2(MovimientoHorizontal * VelocidadMovimiento, rb.linearVelocity.y);
 
         //aplicar fuerza a jugador
         rb.linearVelocity = VectorMovimiento;
@@ -47,7 +53,7 @@ public class PlayerController : MonoBehaviour
         //salto jugador
         if (Input.GetButton("Jump"))
         {
-            if (puede_saltar == true)
+            if (puede_saltar == true && Muerto == false)
             {
                 Saltar();
             }
@@ -62,6 +68,8 @@ public class PlayerController : MonoBehaviour
         {
             animator.SetBool("Caminando", true);
         }
+
+        animator.SetBool("Muerto", Muerto);
     }
 
 
@@ -87,8 +95,9 @@ public class PlayerController : MonoBehaviour
         if (tagActual == "MUERTE") 
         {
             contador_muertes++;
-            gameObject.transform.position = PuntoInicio.transform.position;
+            //gameObject.transform.position = PuntoInicio.transform.position;
             TextoMuertes.text = "Muertes " + contador_muertes; 
+            Muerto = true;
         }
 
         if (tagActual == "PREMIO")
@@ -103,6 +112,7 @@ public class PlayerController : MonoBehaviour
         {
             //cuando llegue a la meta 
             SceneManager.LoadScene("JUEGO");
+            Muerto = false;
         }
     }
 
@@ -122,6 +132,13 @@ public class PlayerController : MonoBehaviour
         {
             puede_saltar = true;
         }
+    }
+
+    public  void ReiniciarNivel()
+    {
+        Muerto = false;
+        gameObject.transform.position = PuntoInicio.transform.position;
+        contador_premios = 0;
     }
 }
 
